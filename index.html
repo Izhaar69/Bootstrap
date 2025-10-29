@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Izi Gear | Homepage</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+  <style>
+    body {
+      background-color: aquamarine;
+    }
+
+    img {
+      object-fit: cover;
+      height: 200px;
+      width: 200px;
+    }
+
+    .carousel img {
+      height: 500px;
+      object-fit: cover;
+    }
+
+    footer {
+      font-size: 0.95rem;
+    }
+
+    .quote-card {
+      max-width: 600px;
+      margin: 2rem auto;
+    }
+  </style>
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+
+  <!-- HEADER -->
+  <header class="py-4 text-center animate__animated animate__bounce animate__delay-2s">
+    <figure>
+      <blockquote class="blockquote mb-1">
+        <p class="fs-2 fw-bold">Izi Gear</p>
+      </blockquote>
+      <figcaption class="blockquote-footer">
+        We are what we've become through your <cite title="Source Title">continuous support.</cite>
+      </figcaption>
+    </figure>
+  </header>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg bg-dark navbar-dark">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="./index.html">Navigation</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" href="./index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="./contact.html">Contact</a></li>
+          <li class="nav-item"><a class="nav-link" href="./about.html">Information</a></li>
+          <li class="nav-item"><a class="nav-link" href="./products.html">Products</a></li>
+        </ul>
+        <form class="d-flex" role="search">
+          <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+          <button class="btn btn-outline-success" type="submit">Search</button>
+        </form>
+      </div>
+    </div>
+  </nav>
+
+  <!-- CAROUSEL -->
+  <section class="mt-4">
+    <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"
+          aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+          aria-label="Slide 2"></button>
+      </div>
+
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img
+            src="https://boardroom.tv/wp-content/uploads/2023/08/GettyImages-1250226735-e1691441209763.jpg"
+            class="d-block w-100" alt="Welcome Slide">
+          <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded-3 p-2">
+            <h5>Welcome to our online store</h5>
+            <p>We only stock the best of every brand.</p>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <img
+            src="https://tse2.mm.bing.net/th/id/OIP.1TAc57XH2wLmKKy-MWWl4gHaFk?w=996&h=750&rs=1&pid=ImgDetMain&o=7&rm=3"
+            class="d-block w-100" alt="Top Rated Store Slide">
+          <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded-3 p-2">
+            <h5>#1 Online Shoe Store</h5>
+            <p>Best shoe store worldwide.</p>
+          </div>
+        </div>
+      </div>
+
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
+        data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
+        data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- PROMOTION ALERT -->
+  <div class="alert alert-dark text-center mt-4 mx-3" role="alert">
+    <strong>Special Offer:</strong> Buy any 3 sneakers and get 30% off your next 2 purchases!
+  </div>
+
+  <!-- QUOTE CARD -->
+  <div class="card quote-card shadow-sm">
+    <div class="card-header bg-dark text-white text-center fw-semibold">
+      Quote
+    </div>
+    <div class="card-body text-center">
+      <figure class="mb-0">
+        <blockquote class="blockquote mb-2">
+          <p>You are only as great as the shoes you wear.</p>
+        </blockquote>
+        <figcaption class="blockquote-footer">
+          Author: <cite title="Source Title">~ I. Ismail</cite>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="bg-dark text-white text-center py-4 mt-auto">
+    <div class="container">
+      <h5 class="fw-bold">Contact Us</h5>
+      <p class="mb-1">
+        <strong>Mobile:</strong> 056 344 4821 &nbsp; | &nbsp;
+        <strong>Tel:</strong> 021 345 6789 &nbsp; | &nbsp;
+        <strong>Email:</strong> Assistance@Izi'sGear.co.za
+      </p>
+      <small>&copy; 2025 Izi Gear. All rights reserved.</small>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>
